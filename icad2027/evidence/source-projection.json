@@ -1,0 +1,35 @@
+{
+  "boundary": "Scored-record reproduction; not raw provider replay. Historical source paths retained in the provenance mapping; exported evidence uses descriptive paths.",
+  "projected_input_sha256": {
+    "evidence/holdout/anthropic.jsonl": "0e115b698e8fdebef0b38edc888280c60cb4e92d31a26103d644cf4c09dcb160",
+    "evidence/holdout/openai.jsonl": "798105aa4a5066c6cd9f43e9feef7699a1045fef12d3e3616dce07fee075ce0d",
+    "evidence/holdout/qwen.jsonl": "8ae060edfca6281bbc46b0728dd8eec00f2da9eb5b08731e1206a19d02677643",
+    "evidence/main/anthropic.jsonl": "ed22de16fa606e20c8e112991b93af922ef6704287a88f28d47893758c15a3ec",
+    "evidence/main/openai.jsonl": "731e3ee85b01b64f0622639e838397a1fa93a79e1e7a1ee238b3c1e87538f8c2",
+    "evidence/main/qwen.jsonl": "e233757e296a217c0e091216998139c9f50c9bf76d81b546577c7ec611ce1d3a"
+  },
+  "source_input_sha256": {
+    "docs/anthropic-v36-main-2026-10-07/scenario-results.jsonl": "e12f9213034664edd5cdbe29d437f56be01d4d9c04c5c36605ed7becba35713a",
+    "docs/openai-v36-main-2026-10-07/scenario-results.jsonl": "0dd449f92066d21bfc7c8a89c95c886b55c1e664f1af5b6adf05bbd0a52fb31b",
+    "paper/agent-2027-routing-evidence.json": "d9aec86af9d2e4abbd79df45c436f958026b8e4dd9fefade813132af47afd3fe",
+    "reports/agent-2027-differentiation/summary.json": "bf17d8e0c3536e76ae9e58974d267a326626aa8c9858273ce81b5d0f516cf638",
+    "reports/agent-2027-label-error-audit/summary.json": "3b6342dba5a3fa3f02e17d8ce5790909e1190354c9bdbab22b2f5c0dc469ec80",
+    "reports/mia-bench-b4-b5-audit/summary.json": "dfee027adb6dcc9bdc935ca54846d1b43d38d45852d75bb80a21431c77aeed70",
+    "reports/mia-bench-failure-decomposition/anthropic-cases.jsonl": "a5ad7f7a364faf178dfde3c34482810d3983a2c221f630746d2ab2c431e6e16e",
+    "reports/mia-bench-failure-decomposition/openai-cases.jsonl": "34b22e461a0cfdc94e320744c4617ccbd591fb46808e23c94db984f20657625e",
+    "reports/mia-bench-failure-decomposition/qwen-cases.jsonl": "4da5dfb0f0d3b993019f3c28338cddf49fa7a136f5f3e6409cb8b6e4621a83b1",
+    "reports/mia-bench-qwen-v35-main/scenario-results.jsonl": "3ba7a15a931de430b7cbcf43ba9222265ec3150cd60432bbfb4b7964c5e2fd25"
+  },
+  "source_to_export_path": {
+    "docs/anthropic-v36-main-2026-10-07/scenario-results.jsonl": "evidence/main/anthropic.jsonl",
+    "docs/openai-v36-main-2026-10-07/scenario-results.jsonl": "evidence/main/openai.jsonl",
+    "paper/agent-2027-routing-evidence.json": "evidence/reference-routing.json",
+    "reports/agent-2027-differentiation/summary.json": "evidence/reference-pairs.json",
+    "reports/agent-2027-label-error-audit/summary.json": "evidence/input-checks/holdout.json",
+    "reports/mia-bench-b4-b5-audit/summary.json": "evidence/input-checks/main.json",
+    "reports/mia-bench-failure-decomposition/anthropic-cases.jsonl": "evidence/holdout/anthropic.jsonl",
+    "reports/mia-bench-failure-decomposition/openai-cases.jsonl": "evidence/holdout/openai.jsonl",
+    "reports/mia-bench-failure-decomposition/qwen-cases.jsonl": "evidence/holdout/qwen.jsonl",
+    "reports/mia-bench-qwen-v35-main/scenario-results.jsonl": "evidence/main/qwen.jsonl"
+  }
+}

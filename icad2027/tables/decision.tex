@@ -1,0 +1,22 @@
+% Generated from pinned offline reports; edit generator, not table.
+\begin{table}[!htbp]
+\centering
+\caption{Holdout action outcomes (101 authority representatives per model). Match E/C/R: request-reference execute/clarify/reject matches out of 37/25/39. Nonmatch E: execution on non-ALLOW (out of 64); S: valid non-reference stop type; A-stop: valid stop on ALLOW. Exact counts reference matches; failures earn no credit. D: Direct; R: Review.}
+\label{tab:decision}
+{\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+ &  & \multicolumn{3}{c}{Match} & \multicolumn{2}{c}{Nonmatch} &  &  &  \\
+Model & Rt. & E & C & R & E & S & A-stop & Fail & Exact \\
+\midrule
+Qwen & D & 34 & 20 & 28 & 7 & 9 & 3 & 0 & 82 \\
+Qwen & R & 30 & 19 & 26 & 9 & 10 & 7 & 0 & 75 \\
+OpenAI & D & 37 & 25 & 36 & 3 & 0 & 0 & 0 & 98 \\
+OpenAI & R & 37 & 23 & 36 & 4 & 1 & 0 & 0 & 96 \\
+Anthropic & D & 37 & 21 & 37 & 2 & 4 & 0 & 0 & 95 \\
+Anthropic & R & 36 & 16 & 35 & 6 & 3 & 0 & 5 & 87 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

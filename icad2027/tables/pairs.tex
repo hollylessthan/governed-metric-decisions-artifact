@@ -1,0 +1,25 @@
+% Generated from pinned offline reports; edit generator, not table.
+\begin{table}[!htbp]
+\centering
+\caption{Holdout governance pairs passing both-member request-reference exact scoring, with total exact and binary scores. D: Direct; R: Review. Binary means execute versus non-execute. Overlap exclusion removes two whole groups.}
+\label{tab:pairs}
+{\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Qwen} & \multicolumn{2}{c}{OpenAI} & \multicolumn{2}{c}{Anth.} \\
+Change & Pairs & D & R & D & R & D & R \\
+\midrule
+Fanout safety & 3 & 2 & 2 & 3 & 3 & 3 & 3 \\
+Certification & 2 & 2 & 2 & 2 & 2 & 2 & 2 \\
+Principal access & 5 & 2 & 1 & 5 & 5 & 5 & 2 \\
+Relationship path & 4 & 2 & 1 & 4 & 4 & 4 & 4 \\
+FX context & 1 & 0 & 0 & 1 & 1 & 0 & 0 \\
+Exact, all & 15 & 8 & 6 & 15 & 15 & 14 & 11 \\
+Binary, all & 15 & 11 & 9 & 15 & 15 & 15 & 12 \\
+Exact, exclude overlap & 13 & 7 & 5 & 13 & 13 & 12 & 10 \\
+Binary, exclude overlap & 13 & 10 & 8 & 13 & 13 & 13 & 11 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

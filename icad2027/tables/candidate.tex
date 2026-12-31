@@ -1,0 +1,18 @@
+% Generated from pinned offline reports; edit generator, not table.
+\begin{table}[!htbp]
+\centering
+\caption{Candidate diagnostics on the 101-unit holdout. Field match uses normalized reference fields; rule disagreement counts candidate-rule decisions different from the request label. Rules reference matches out of 101; non-ALLOW executions out of 64. Direct emits no candidate.}
+\label{tab:candidate}
+{\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & \shortstack{Match\\all} & \shortstack{Match\\approved} & \shortstack{Rule\\diff.} & \shortstack{Rules\\exact} & \shortstack{Rules\\exec.} \\
+\midrule
+Qwen & 66/101 & 19/30 & 5/101 & 96 & 5 \\
+OpenAI & 83/101 & 25/37 & 0/101 & 101 & 0 \\
+Anthropic & 59/96 & 16/36 & 5/96 & 91 & 4 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

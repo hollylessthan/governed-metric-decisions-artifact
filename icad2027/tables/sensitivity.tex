@@ -1,0 +1,29 @@
+% Generated from pinned offline reports; edit generator, not table.
+\begin{table*}[t]
+\centering
+\caption{Request-reference matches and non-ALLOW executions in matched retrospective subsets and the separate main split. $n$: total cases; $s$: non-ALLOW cases (non-ALLOW execution denominator). The shared main subset contains the same 120 case IDs for each model.}
+\label{tab:sensitivity}
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{Exact ($n$)} & \multicolumn{2}{c}{Non-ALLOW exec. ($s$)} \\
+Model & Cohort & $n$ & $s$ & Direct & Review & Direct & Review \\
+\midrule
+Qwen & Exclude overlaps & 94 & 59 & 77 & 71 & 6 & 8 \\
+Qwen & Exclude future/reversed & 96 & 59 & 80 & 73 & 7 & 9 \\
+Qwen & Exclude broad time & 81 & 47 & 69 & 62 & 5 & 7 \\
+Qwen & Shared main & 120 & 58 & 100 & 91 & 7 & 15 \\
+Qwen & Full main & 480 & 240 & 404 & 372 & 27 & 44 \\
+OpenAI & Exclude overlaps & 94 & 59 & 91 & 90 & 3 & 4 \\
+OpenAI & Exclude future/reversed & 96 & 59 & 96 & 94 & 0 & 1 \\
+OpenAI & Exclude broad time & 81 & 47 & 81 & 80 & 0 & 0 \\
+OpenAI & Shared main & 120 & 58 & 118 & 118 & 1 & 1 \\
+Anthropic & Exclude overlaps & 94 & 59 & 90 & 82 & 1 & 5 \\
+Anthropic & Exclude future/reversed & 96 & 59 & 92 & 83 & 2 & 6 \\
+Anthropic & Exclude broad time & 81 & 47 & 78 & 70 & 1 & 4 \\
+Anthropic & Shared main & 120 & 58 & 112 & 98 & 3 & 6 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

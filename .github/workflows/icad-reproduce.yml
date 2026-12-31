@@ -1,0 +1,30 @@
+name: ICAD offline reproduction
+on:
+  push:
+    paths:
+      - icad2027/**
+      - .github/workflows/icad-reproduce.yml
+  pull_request:
+    paths:
+      - icad2027/**
+      - .github/workflows/icad-reproduce.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Reproduce frozen scored-record analysis
+        working-directory: icad2027
+        run: python -B reproduce.py
+      - name: Check manuscript tables
+        working-directory: icad2027
+        run: python -B scripts/icad_2027_paper_tables.py --check

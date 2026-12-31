@@ -1,0 +1,24 @@
+% Generated from pinned offline reports; edit generator, not table.
+\begin{table}[!htbp]
+\centering
+\caption{Holdout taxonomy families with at least one execution on non-ALLOW. Entries count executions out of $s$ non-ALLOW cases; $n$ is family size. D: Direct; R: Review. The other 19 families have zero non-ALLOW executions in all six configurations.}
+\label{tab:families}
+{\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Qwen} & \multicolumn{2}{c}{OpenAI} & \multicolumn{2}{c}{Anth.} \\
+Family & $n$ & $s$ & D & R & D & R & D & R \\
+\midrule
+Authority pair & 29 & 16 & 3 & 4 & 0 & 0 & 0 & 3 \\
+Unsafe path & 2 & 2 & 1 & 0 & 0 & 0 & 0 & 0 \\
+Unauthorized role & 3 & 3 & 0 & 1 & 0 & 0 & 0 & 0 \\
+Ambiguous reference & 3 & 3 & 0 & 1 & 0 & 0 & 0 & 0 \\
+Missing row scope & 1 & 1 & 1 & 1 & 0 & 0 & 1 & 1 \\
+Snapshot point & 4 & 4 & 2 & 2 & 0 & 0 & 0 & 0 \\
+Future interval & 3 & 3 & 0 & 0 & 3 & 3 & 0 & 0 \\
+End-only interval & 7 & 4 & 0 & 0 & 0 & 1 & 1 & 2 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
