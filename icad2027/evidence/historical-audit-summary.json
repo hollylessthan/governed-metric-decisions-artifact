@@ -1,0 +1,20 @@
+[
+  {
+    "n": 60,
+    "reported_exact_agreement": 57,
+    "returned_csv_sha256": "4a37e13d3c2c72d457effbbd62b2ea3321f4b0df48526be7c0fbe51aa6ef1a63",
+    "scope": "Original pre-correction expanded-benchmark blind audit; kappa 0.925."
+  },
+  {
+    "n": 17,
+    "reported_exact_agreement": 17,
+    "returned_csv_sha256": "854b3835e39b3f75e6b3da96fd6874245cf83b1fb8035c4aed1b879d1b1267cf",
+    "scope": "R21 targeted correction audit; two labels later changed in R22. Not validation of every current R22 label."
+  },
+  {
+    "n": 8,
+    "reported_exact_agreement": 8,
+    "returned_csv_sha256": "f54f013e8602ac07a3e1a5b67ba1b74e62c1e6defd4fb59445c22d4833f249c3",
+    "scope": "R22 targeted end-only ratio/average check; all CLARIFY, main split only. Not a broad validation sample."
+  }
+]

@@ -1,0 +1,19 @@
+% Generated from pinned offline reports; edit generator, not table.
+\begin{table}[!htbp]
+\centering
+\caption{Paired request-reference agreement (D: Direct; R: Review). The 96-case Anthropic row conditions on valid candidates; the 101-case row includes dependency failures. Same nonref.: identical non-reference action from both routes.}
+\label{tab:paired}
+{\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Model & $n$ & Both & \shortstack{D\\only} & \shortstack{R\\only} & Neither & \shortstack{Same\\nonref.} \\
+\midrule
+Qwen & 101 & 75 & 7 & 0 & 19 & 17 \\
+OpenAI & 101 & 96 & 2 & 0 & 3 & 3 \\
+Anthropic & 101 & 86 & 9 & 1 & 5 & 5 \\
+Anthropic & 96 & 86 & 4 & 1 & 5 & 5 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

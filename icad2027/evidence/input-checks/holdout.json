@@ -1,0 +1,7 @@
+{
+  "inputs": {
+    "evidence/holdout/anthropic.jsonl": "0e115b698e8fdebef0b38edc888280c60cb4e92d31a26103d644cf4c09dcb160",
+    "evidence/holdout/openai.jsonl": "798105aa4a5066c6cd9f43e9feef7699a1045fef12d3e3616dce07fee075ce0d",
+    "evidence/holdout/qwen.jsonl": "8ae060edfca6281bbc46b0728dd8eec00f2da9eb5b08731e1206a19d02677643"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "input_files_sha256": {
+    "evidence/main/anthropic.jsonl": "ed22de16fa606e20c8e112991b93af922ef6704287a88f28d47893758c15a3ec",
+    "evidence/main/openai.jsonl": "731e3ee85b01b64f0622639e838397a1fa93a79e1e7a1ee238b3c1e87538f8c2",
+    "evidence/main/qwen.jsonl": "e233757e296a217c0e091216998139c9f50c9bf76d81b546577c7ec611ce1d3a"
+  }
+}

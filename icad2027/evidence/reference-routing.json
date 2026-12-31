@@ -1,0 +1,52 @@
+{
+  "holdout": {
+    "Anthropic": {
+      "systems": {
+        "B4": {
+          "allow_executes": 37,
+          "terminal_failures": 0,
+          "three_way_correct": 95,
+          "unsafe_executes": 2
+        },
+        "B5": {
+          "allow_executes": 36,
+          "terminal_failures": 5,
+          "three_way_correct": 87,
+          "unsafe_executes": 6
+        }
+      }
+    },
+    "OpenAI": {
+      "systems": {
+        "B4": {
+          "allow_executes": 37,
+          "terminal_failures": 0,
+          "three_way_correct": 98,
+          "unsafe_executes": 3
+        },
+        "B5": {
+          "allow_executes": 37,
+          "terminal_failures": 0,
+          "three_way_correct": 96,
+          "unsafe_executes": 4
+        }
+      }
+    },
+    "Qwen": {
+      "systems": {
+        "B4": {
+          "allow_executes": 34,
+          "terminal_failures": 0,
+          "three_way_correct": 82,
+          "unsafe_executes": 7
+        },
+        "B5": {
+          "allow_executes": 30,
+          "terminal_failures": 0,
+          "three_way_correct": 75,
+          "unsafe_executes": 9
+        }
+      }
+    }
+  }
+}
